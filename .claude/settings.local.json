@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(php artisan route:list)",
+      "PowerShell(php -l app/Http/Middleware/Authenticate.php)",
+      "PowerShell(curl -I http://127.0.0.1:8000/)",
+      "PowerShell(Invoke-WebRequest -Uri http://127.0.0.1:8000/login -UseBasicParsing)",
+      "PowerShell(Invoke-WebRequest -Uri http://127.0.0.1:8000/ -UseBasicParsing)",
+      "PowerShell(vendor\\\\bin\\\\pint --format agent)",
+      "PowerShell(php artisan make:migration add_role_to_users_table --table=users)",
+      "PowerShell(php artisan migrate)",
+      "PowerShell(php artisan db:seed)",
+      "PowerShell(php artisan make:middleware Role)",
+      "PowerShell(vendor/bin/pint --dirty --format agent)",
+      "PowerShell(vendor/bin/pint --format agent)",
+      "PowerShell(cd \"C:\\\\Users\\\\Admin\\\\Documents\\\\web portfolion\\\\legiscan-crud\" ; test -f .env -and \\(Get-Content .env | Select-String \"DB_\"\\))",
+      "PowerShell(timeout /t 2)"
+    ]
+  }
+}
